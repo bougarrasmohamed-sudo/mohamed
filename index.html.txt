@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soutien Scolaire - Cours Particuliers</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #34495e;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 10px;
+    padding: 12px 20px;
+    border: none;
+    background: #2c3e50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Soutien Scolaire Personnalisé</h1>
+    <p>Du primaire au lycée</p>
+</header>
+
+<nav>
+    <a href="#apropos">À propos</a>
+    <a href="#matieres">Matières</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Améliorez vos résultats dès maintenant</h1>
+    <p>Cours adaptés à chaque élève avec suivi personnalisé.</p>
+    <a href="#contact" class="button">Réserver un cours</a>
+</section>
+
+<section id="apropos">
+    <h2>À propos</h2>
+    <p>Professeur expérimenté proposant un accompagnement personnalisé en mathématiques, français et sciences. Méthode claire, efficace et adaptée au niveau de chaque élève.</p>
+</section>
+
+<section id="matieres">
+    <h2>Matières proposées</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Mathématiques</h3>
+            <p>Primaire, collège et lycée</p>
+        </div>
+        <div class="card">
+            <h3>Français</h3>
+            <p>Grammaire, rédaction, préparation examens</p>
+        </div>
+        <div class="card">
+            <h3>Physique-Chimie</h3>
+            <p>Explications simples et méthodologie</p>
+        </div>
+    </div>
+</section>
+
+<section id="tarifs">
+    <h2>Tarifs</h2>
+    <ul>
+        <li>Primaire : 20€/heure</li>
+        <li>Collège : 25€/heure</li>
+        <li>Lycée : 30€/heure</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <textarea rows="5" placeholder="Votre message"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Soutien Scolaire - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
